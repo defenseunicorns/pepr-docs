@@ -45,7 +45,7 @@
     "pagefind": "^1.6.0"
   },
   "devDependencies": {
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "^3.7.8",
     "@defenseunicorns/eslint-config": "^1.2.0",
     "@vitest/coverage-v8": "^5.1.2",
     "esbuild": "^0.28.2",
